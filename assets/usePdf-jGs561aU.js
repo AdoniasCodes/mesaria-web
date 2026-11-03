@@ -1,0 +1,1 @@
+import{u as e}from"./Icon-wIWqn2mf.js";import{mt as t,nt as n}from"./index-DAbrCH-B.js";import{a as r}from"./pdf-Bi6taOlY.js";var i=e();function a(){let[e,a]=(0,i.useState)(null),{busy:o,run:s}=n();return{pdf:e,setPdf:a,pick:e=>{let n=e[0];if(n)return s(async()=>{let e=await t(n),i=await r(e,n.name);a({file:n,bytes:e,pages:i.getPageCount()})})},loading:o}}export{a as t};

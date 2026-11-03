@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mesaria: everyday tools that work offline</title>
+    <meta name="description" content="Free tools for PDFs, photos, Ethiopian dates, Ge'ez numbers, fuel and loan costs. Works on your device, no uploads, no pop-up ads." />
+    <meta name="theme-color" content="#f4f6f3" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e1618" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://adoniascodes.github.io/mesaria-web/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Mesaria" />
+    <meta property="og:title" content="Mesaria: PDF, Ethiopian calendar and everyday tools" />
+    <meta property="og:description" content="Read and edit PDFs, scan papers, Ethiopian calendar, bank rates and calculators. In English and Amharic. Your files never leave your device." />
+    <meta property="og:url" content="https://adoniascodes.github.io/mesaria-web/" />
+    <meta property="og:image" content="https://adoniascodes.github.io/mesaria-web/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mesaria","applicationCategory":"UtilitiesApplication","operatingSystem":"Android, Web","inLanguage":["en","am"],"description":"Read and edit PDFs, scan papers, Ethiopian calendar, bank rates and calculators. Your files never leave your device.","url":"https://adoniascodes.github.io/mesaria-web/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+    </script>
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-DAbrCH-B.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
+    <link rel="modulepreload" crossorigin href="./assets/Icon-wIWqn2mf.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-BbbETgeG.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BMrBew-h.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <h1>Mesaria: PDF, Ethiopian calendar and everyday tools</h1>
+      <p>Read and edit PDFs, scan papers, Ethiopian calendar, bank rates and calculators, in English and Amharic. Mesaria needs JavaScript to run. <a href="privacy.html">Privacy policy</a></p>
+    </noscript>
+    <script>
+      // Old phones: Mesaria needs a web engine (Android System WebView / Chrome) from 2020 or later.
+      // Older engines cannot run the app at all, so show how to update instead of a blank screen.
+      // Plain ES5 on purpose: this must run on very old engines.
+      (function () {
+        var m = /Chrome\/(\d+)/.exec(navigator.userAgent);
+        var tooOld = (m && parseInt(m[1], 10) < 80) || !('noModule' in document.createElement('script'));
+        if (!tooOld) return;
+        var isAndroid = /Android/.test(navigator.userAgent);
+        var store = 'https://play.google.com/store/apps/details?id=com.google.android.webview';
+        document.getElementById('root').innerHTML =
+          '<div style="max-width:520px;margin:0 auto;padding:32px 20px;font:18px/1.6 sans-serif;color:#14222a">' +
+          '<h1 style="font-size:24px;margin:0 0 12px">Mesaria</h1>' +
+          '<p style="margin:0 0 6px"><b>Your phone needs one free update before Mesaria can open.</b></p>' +
+          '<p style="margin:0 0 16px">Mesaria ከመከፈቱ በፊት ስልክዎ አንድ ነጻ ማሻሻያ ያስፈልገዋል።</p>' +
+          (isAndroid
+            ? '<p style="margin:0 0 6px">Update "Android System WebView" in the Play Store, then open Mesaria again.</p>' +
+              '<p style="margin:0 0 20px">Play Store ውስጥ &quot;Android System WebView&quot;ን ያዘምኑ፣ ከዚያ Mesariaን እንደገና ይክፈቱ።</p>' +
+              '<a href="' + store + '" style="display:inline-block;padding:14px 24px;border-radius:26px;background:#0b5d6b;color:#fff;text-decoration:none;font-weight:bold">Open Play Store / Play Storeን ይክፈቱ</a>' +
+              '<p style="margin:20px 0 0;color:#4a5961">It is free and takes about a minute on Wi-Fi. ነጻ ነው፤ በWi-Fi አንድ ደቂቃ ያህል ብቻ ይወስዳል።</p>'
+            : '<p>Please update your web browser, then open Mesaria again.</p>') +
+          '</div>';
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1 @@
+.convert-choice{grid-template-columns:1fr 1fr;gap:10px;display:grid}.convert-choice .btn{text-align:center;flex-direction:column;min-height:88px}.convert-choice .btn svg{width:28px;height:28px}.convert-choice .btn.secondary[aria-pressed=false]{background:var(--surface-2)}@media (max-width:340px){.convert-choice{grid-template-columns:1fr}}
